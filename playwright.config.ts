@@ -26,7 +26,7 @@ export default defineConfig({
     ['list'], // zeigt Fortschritt in der Konsole
     ['html', { outputFolder: 'playwright-report', open: 'never' }],
     ['json', { outputFile: 'test-results/jsonReport.json' }],
-    ['junit', { outputFile: 'test-results/junitReport.json' }],
+    ['junit', { outputFile: 'test-results/junitReport.xml' }],
     ['allure-playwright'],
   ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
